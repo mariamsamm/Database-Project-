@@ -2,12 +2,12 @@
 
 Tables owned: patient, patient_vitals, admission, admission_room, treatment_relationship, prescription, prescription_item, uploaded_file.
 
-Each diagram has a **Mermaid** version (GitHub draws it on the page) and an editable **draw.io** version.
+Each diagram has a **Mermaid** version (GitHub draws it on the page) and the editable **draw.io** original.
 
 | # | Mermaid (view on GitHub) | draw.io (open in diagrams.net) | Diagram |
 |---|---|---|---|
-| 1 | [erd.md](erd.md) | `drawio/member2_erd.drawio` | ER diagram (entities, relationships, attributes, cardinality) |
-| 2 | [relational-mapping.md](relational-mapping.md) | `drawio/member2_relational_schema.drawio` | relational schema (tables, PK, FK) |
+| 1 | [member2_erd.md](member2_erd.md) | `drawio/member2_erd.drawio` | ER diagram |
+| 2 | [member2_relational_schema.md](member2_relational_schema.md) | `drawio/member2_relational_schema.drawio` | relational schema |
 
 SQL: [member2_tables.sql](member2_tables.sql) creates the 8 tables (MySQL, lab style).
 
