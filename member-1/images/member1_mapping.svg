@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="76 47 2348 1143" width="2348" height="1143">
-<rect x="76" y="47" width="2348" height="1143" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="76 47 1613 983" width="1613" height="983">
+<rect x="76" y="47" width="1613" height="983" fill="#ffffff"/>
 <polyline points="374.5,239.0 375.0,255.0 204.0,255.0 204.0,160.0 272.0,160.0 271.5,134.0" fill="none" stroke="#000000" stroke-width="1.2"/>
 <polygon points="271.5,134.0 275.2,142.9 268.2,143.1" fill="#000000" stroke="#000000"/>
 <polyline points="666.5,355.0 667.0,418.0 162.0,418.0 162.0,636.0 249.0,636.0 249.3,620.0" fill="none" stroke="#000000" stroke-width="1.2"/>
@@ -20,28 +20,6 @@
 <polygon points="278.7,620.0 282.3,629.0 275.3,629.0" fill="#000000" stroke="#000000"/>
 <polyline points="554.0,968.0 554.0,1000.0 1330.0,1000.0 1330.0,143.0 1359.0,143.0" fill="none" stroke="#000000" stroke-width="1.2"/>
 <polygon points="1359.0,143.0 1350.0,146.5 1350.0,139.5" fill="#000000" stroke="#000000"/>
-<polyline points="1509.0,294.0 1509.0,211.0 1438.5,211.0 1438.5,143.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="1438.5,143.0 1442.0,152.0 1435.0,152.0" fill="#000000" stroke="#000000"/>
-<polyline points="1534.0,464.0 1534.0,507.0 1273.0,507.0 1273.0,219.0 1412.0,219.0 1412.0,143.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="1412.0,143.0 1415.5,152.0 1408.5,152.0" fill="#000000" stroke="#000000"/>
-<polyline points="1583.0,554.0 1583.0,496.0 1420.0,496.0 1420.0,464.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="1420.0,464.0 1423.5,473.0 1416.5,473.0" fill="#000000" stroke="#000000"/>
-<polyline points="1689.0,594.0 1689.0,639.0 1150.0,639.0 1150.0,868.0 244.8,868.0 244.8,838.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="244.8,838.0 248.3,847.0 241.3,847.0" fill="#000000" stroke="#000000"/>
-<polyline points="1558.0,854.0 1558.0,880.0 1259.0,880.0 1259.0,187.0 1390.0,187.0 1390.0,143.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="1390.0,143.0 1393.5,152.0 1386.5,152.0" fill="#000000" stroke="#000000"/>
-<polyline points="1635.5,724.0 1635.5,740.0 1136.0,740.0 1136.0,690.0 298.8,690.0 298.8,614.5" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="298.8,614.5 302.3,623.5 295.3,623.5" fill="#000000" stroke="#000000"/>
-<polyline points="1558.0,814.0 1558.0,770.0 1239.0,770.0 1239.0,133.0 1359.0,133.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="1359.0,133.0 1350.0,136.5 1350.0,129.5" fill="#000000" stroke="#000000"/>
-<polyline points="1659.5,854.0 1659.5,900.0 1180.0,900.0 1180.0,550.0 286.0,550.0 286.0,590.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="286.0,590.0 282.5,581.0 289.5,581.0" fill="#000000" stroke="#000000"/>
-<polyline points="1620.0,960.0 1620.0,918.0 1432.0,918.0 1432.0,854.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="1432.0,854.0 1435.5,863.0 1428.5,863.0" fill="#000000" stroke="#000000"/>
-<polyline points="1758.0,960.0 1758.0,920.0 2189.0,920.0 2189.0,357.0 2305.0,357.0 2305.0,310.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="2305.0,310.0 2308.5,319.0 2301.5,319.0" fill="#000000" stroke="#000000"/>
-<polyline points="1502.0,1114.0 1502.0,1160.0 1209.0,1160.0 1209.0,113.0 1359.0,113.0" fill="none" stroke="#000000" stroke-width="1.5"/>
-<polygon points="1359.0,113.0 1350.0,116.5 1350.0,109.5" fill="#000000" stroke="#000000"/>
 <text x="224.0" y="94.5" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">HOSPITAL</text>
 <rect x="220.0" y="104.0" width="103.0" height="30.0" fill="#ffffff" stroke="#333333" stroke-width="1"/>
 <text x="271.5" y="123.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">hospital_id</text>
@@ -148,114 +126,7 @@
 <text x="782.0" y="957.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">end_datetime</text>
 <rect x="837.0" y="938.0" width="155.0" height="30.0" fill="#ffffff" stroke="#333333" stroke-width="1"/>
 <text x="914.5" y="957.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">reservation_status</text>
-<text x="1363.0" y="92.5" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">PATIENT</text>
-<rect x="1359.0" y="103.0" width="106.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="1412.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">patient_id</text>
-<rect x="1465.0" y="103.0" width="90.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="1510.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">ssn (UQ)</text>
-<rect x="1555.0" y="103.0" width="106.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="1608.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">first_name</text>
-<rect x="1661.0" y="103.0" width="97.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="1709.5" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">last_name</text>
-<rect x="1758.0" y="103.0" width="90.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="1803.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">gender</text>
-<rect x="1848.0" y="103.0" width="130.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="1913.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">date_of_birth</text>
-<rect x="1978.0" y="103.0" width="90.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="2023.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">phone</text>
-<rect x="2068.0" y="103.0" width="90.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="2113.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">email</text>
-<rect x="2158.0" y="103.0" width="90.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="2203.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">address</text>
-<rect x="2248.0" y="103.0" width="146.0" height="40.0" fill="#eeeeee" stroke="#ffffff" stroke-width="1"/>
-<text x="2321.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">medical_history</text>
-<rect x="2240.0" y="270.0" width="130.0" height="40.0" fill="#b3b3b3" stroke="#ffffff" stroke-width="1" stroke-dasharray="6 4"/>
-<text x="2305.0" y="294.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">medication_id</text>
-<text x="1363.0" y="283.6" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">PATIENT_VITALS</text>
-<rect x="1359.0" y="294.0" width="97.0" height="40.0" fill="#ffcccc" stroke="#ffffff" stroke-width="1"/>
-<text x="1407.5" y="318.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">vitals_id</text>
-<rect x="1456.0" y="294.0" width="106.0" height="40.0" fill="#ffcccc" stroke="#ffffff" stroke-width="1"/>
-<text x="1509.0" y="318.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">patient_id</text>
-<rect x="1562.0" y="294.0" width="138.0" height="40.0" fill="#ffcccc" stroke="#ffffff" stroke-width="1"/>
-<text x="1631.0" y="318.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">blood_pressure</text>
-<rect x="1700.0" y="294.0" width="106.0" height="40.0" fill="#ffcccc" stroke="#ffffff" stroke-width="1"/>
-<text x="1753.0" y="318.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">heart_rate</text>
-<rect x="1806.0" y="294.0" width="114.0" height="40.0" fill="#ffcccc" stroke="#ffffff" stroke-width="1"/>
-<text x="1863.0" y="318.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">temperature</text>
-<rect x="1920.0" y="294.0" width="114.0" height="40.0" fill="#ffcccc" stroke="#ffffff" stroke-width="1"/>
-<text x="1977.0" y="318.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">recorded_at</text>
-<text x="1363.0" y="413.6" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">ADMISSION</text>
-<rect x="1359.0" y="424.0" width="122.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1420.0" y="448.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">admission_id</text>
-<rect x="1481.0" y="424.0" width="106.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1534.0" y="448.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">patient_id</text>
-<rect x="1587.0" y="424.0" width="138.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1656.0" y="448.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">admission_date</text>
-<rect x="1725.0" y="424.0" width="138.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1794.0" y="448.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">discharge_date</text>
-<rect x="1863.0" y="424.0" width="155.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1940.5" y="448.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">admission_reason</text>
-<rect x="2018.0" y="424.0" width="155.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="2095.5" y="448.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">admission_status</text>
-<text x="1363.0" y="543.6" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">ADMISSION_ROOM</text>
-<rect x="1359.0" y="554.0" width="163.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1440.5" y="578.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">admission_room_id</text>
-<rect x="1522.0" y="554.0" width="122.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1583.0" y="578.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">admission_id</text>
-<rect x="1644.0" y="554.0" width="90.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1689.0" y="578.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">room_id</text>
-<rect x="1734.0" y="554.0" width="138.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1803.0" y="578.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">start_datetime</text>
-<rect x="1872.0" y="554.0" width="122.0" height="40.0" fill="#ffcc99" stroke="#ffffff" stroke-width="1"/>
-<text x="1933.0" y="578.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">end_datetime</text>
-<text x="1363.0" y="673.6" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">TREATMENT_RELATIONSHIP</text>
-<rect x="1359.0" y="684.0" width="122.0" height="40.0" fill="#cce5ff" stroke="#ffffff" stroke-width="1"/>
-<text x="1420.0" y="708.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">treatment_id</text>
-<rect x="1481.0" y="684.0" width="106.0" height="40.0" fill="#cce5ff" stroke="#ffffff" stroke-width="1"/>
-<text x="1534.0" y="708.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">patient_id</text>
-<rect x="1587.0" y="684.0" width="97.0" height="40.0" fill="#cce5ff" stroke="#ffffff" stroke-width="1"/>
-<text x="1635.5" y="708.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">doctor_id</text>
-<rect x="1684.0" y="684.0" width="106.0" height="40.0" fill="#cce5ff" stroke="#ffffff" stroke-width="1"/>
-<text x="1737.0" y="708.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">start_date</text>
-<rect x="1790.0" y="684.0" width="90.0" height="40.0" fill="#cce5ff" stroke="#ffffff" stroke-width="1"/>
-<text x="1835.0" y="708.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">end_date</text>
-<rect x="1880.0" y="684.0" width="122.0" height="40.0" fill="#cce5ff" stroke="#ffffff" stroke-width="1"/>
-<text x="1941.0" y="708.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">weekly_hours</text>
-<text x="1363.0" y="803.6" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">PRESCRIPTION</text>
-<rect x="1359.0" y="814.0" width="146.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="1432.0" y="838.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">prescription_id</text>
-<rect x="1505.0" y="814.0" width="106.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="1558.0" y="838.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">patient_id</text>
-<rect x="1611.0" y="814.0" width="97.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="1659.5" y="838.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">doctor_id</text>
-<rect x="1708.0" y="814.0" width="163.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="1789.5" y="838.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">prescription_date</text>
-<text x="1363.0" y="943.6" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">PRESCRIPTION_ITEM</text>
-<rect x="1359.0" y="960.0" width="188.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="1453.0" y="984.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">prescription_item_id</text>
-<rect x="1547.0" y="960.0" width="146.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="1620.0" y="984.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">prescription_id</text>
-<rect x="1693.0" y="960.0" width="130.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="1758.0" y="984.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">medication_id</text>
-<rect x="1823.0" y="960.0" width="90.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="1868.0" y="984.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">dose</text>
-<rect x="1913.0" y="960.0" width="163.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="1994.5" y="984.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">frequency_per_day</text>
-<rect x="2076.0" y="960.0" width="106.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="2129.0" y="984.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">start_date</text>
-<rect x="2182.0" y="960.0" width="90.0" height="40.0" fill="#ffff88" stroke="#ffffff" stroke-width="1"/>
-<text x="2227.0" y="984.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">end_date</text>
-<text x="1363.0" y="1063.5" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">UPLOADED_FILE</text>
-<rect x="1359.0" y="1074.0" width="90.0" height="40.0" fill="#cdeb8b" stroke="#ffffff" stroke-width="1"/>
-<text x="1404.0" y="1098.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" text-decoration="underline">file_id</text>
-<rect x="1449.0" y="1074.0" width="106.0" height="40.0" fill="#cdeb8b" stroke="#ffffff" stroke-width="1"/>
-<text x="1502.0" y="1098.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-style="italic">patient_id</text>
-<rect x="1555.0" y="1074.0" width="97.0" height="40.0" fill="#cdeb8b" stroke="#ffffff" stroke-width="1"/>
-<text x="1603.5" y="1098.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">file_name</text>
-<rect x="1652.0" y="1074.0" width="97.0" height="40.0" fill="#cdeb8b" stroke="#ffffff" stroke-width="1"/>
-<text x="1700.5" y="1098.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">file_path</text>
-<rect x="1749.0" y="1074.0" width="97.0" height="40.0" fill="#cdeb8b" stroke="#ffffff" stroke-width="1"/>
-<text x="1797.5" y="1098.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">file_type</text>
-<rect x="1846.0" y="1074.0" width="114.0" height="40.0" fill="#cdeb8b" stroke="#ffffff" stroke-width="1"/>
-<text x="1903.0" y="1098.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#000000" text-anchor="middle">upload_date</text>
+<text x="1363.0" y="92.5" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">PATIENT (Member 2)</text>
+<rect x="1359.0" y="103.0" width="106.0" height="40.0" fill="#f5f5f5" stroke="#999999" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="1412.0" y="127.2" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle" text-decoration="underline">patient_id</text>
 </svg>
