@@ -2,6 +2,16 @@
 
 **Tables owned:** `hospital`, `location`, `department`, `department_location`, `doctor`, `room`, `room_reservation`, `staff`
 
+## Diagrams
+
+### ER diagram
+
+![ER diagram](member1_erd.svg)
+
+### Relational mapping
+
+![Relational mapping](member1_mapping.svg)
+
 ## Files
 
 | File | What it is |
@@ -11,7 +21,7 @@
 
 Open the `.drawio` files in [diagrams.net](https://app.diagrams.net) (File → Open from → Device).
 
-## Diagram
+## Diagram (Mermaid)
 
 Tables that only show a primary key (`patient`) belong to other members. They appear here because this member's tables link to them.
 

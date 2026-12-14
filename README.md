@@ -21,11 +21,20 @@ member-1/   ERD + relational mapping (Member 1)
 member-2/   ERD + relational schema + create-table SQL (Member 2)
 member-3/   ERD + relational tables (Member 3)
 final/      merged ERD and merged relational mapping (all 24 tables)
+tools/      drawio2svg.py, turns each .drawio file into the .svg picture next to it
 ```
 
-The `.drawio` files open in [diagrams.net](https://app.diagrams.net) (File → Open from → Device).
+Each `.drawio` file has an `.svg` picture next to it so it shows on GitHub. The `.drawio` files open in [diagrams.net](https://app.diagrams.net) (File → Open from → Device).
 
-## Full database diagram (24 tables, 30 foreign keys)
+## Final ERD (all members)
+
+![Final ERD](final/project_erd_final.svg)
+
+## Final relational mapping (all members)
+
+![Final relational mapping](final/project_mapping_final.svg)
+
+## Full database diagram in Mermaid (24 tables, 30 foreign keys)
 
 ```mermaid
 erDiagram

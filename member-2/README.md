@@ -2,6 +2,16 @@
 
 **Tables owned:** `patient`, `patient_vitals`, `admission`, `admission_room`, `treatment_relationship`, `prescription`, `prescription_item`, `uploaded_file`
 
+## Diagrams
+
+### ER diagram
+
+![ER diagram](member2_erd.svg)
+
+### Relational schema
+
+![Relational schema](member2_relational_schema.svg)
+
 ## Files
 
 | File | What it is |
@@ -12,7 +22,7 @@
 
 Open the `.drawio` files in [diagrams.net](https://app.diagrams.net) (File → Open from → Device).
 
-## Diagram
+## Diagram (Mermaid)
 
 Tables that only show a primary key (`room`, `doctor`, `medication`) belong to other members. They appear here because this member's tables link to them.
 

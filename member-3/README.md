@@ -2,6 +2,16 @@
 
 **Tables owned:** `appointment`, `payment`, `cancellation`, `refund`, `role`, `user_account`, `contact_request`, `medication`
 
+## Diagrams
+
+### ER diagram
+
+![ER diagram](member3_erd.svg)
+
+### Relational tables
+
+![Relational tables](member3_relational_tables.svg)
+
 ## Files
 
 | File | What it is |
@@ -11,7 +21,7 @@
 
 Open the `.drawio` files in [diagrams.net](https://app.diagrams.net) (File → Open from → Device).
 
-## Diagram
+## Diagram (Mermaid)
 
 Tables that only show a primary key (`patient`, `doctor`, `staff`) belong to other members. They appear here because this member's tables link to them.
 
